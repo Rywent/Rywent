@@ -17,13 +17,13 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3>What I'm doing</h3>
-      <ul>
-        <li>Building <b>PixelHabit</b> – A lightweight Material 3 habit tracker for Android.</li>
-        <li>Leveling up in <b>WPF, ASP.NET Core & clean architecture</b>.</li>
-        <li>Exploring modern frontend with <b>React + TypeScript</b>.</li>
-        <li>Open to collaborating on interesting <b>open-source utilities</b>.</li>
-      </ul>
+     <h3>What I'm doing</h3>
+    <ul>
+      <li>Building <a href="https://github.com/Rywent/hookd"><b>Hookd</b></a> – A self-hosted service for reliable, asynchronous webhook delivery.</li>
+      <li>Deepening my knowledge of <b>ASP.NET Core, EF Core & PostgreSQL</b>.</li>
+      <li>Exploring <b>backend architecture, background processing & distributed systems</b>.</li>
+      <li>Open to <b>open-source collaboration & .NET development opportunities</b>.</li>
+    </ul>
       <h3>Currently focusing on</h3>
       <ul>
         <li>Backend architecture & performance</li>
