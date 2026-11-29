@@ -128,28 +128,83 @@
 
 <br>
 
-<h3 align="center">💻 Featured Projects</h3>
-
+<!-- Featured Projects -->
+<h3 align="center">Featured Projects</h3>
 <table width="100%">
   <tr>
+    <!-- WinTrayMemory -->
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Rywent/WinTrayMemory">🖥️ WinTrayMemory</a></h3>
-      <p>Lightweight yet powerful heavy-process monitor and RAM cleaner for Windows. Tracks memory-hungry processes in real time and safely frees RAM using native WinAPI. Lives quietly in the system tray.</p>
+      <h3>
+        <img src="https://api.iconify.design/lucide/monitor.svg?color=%2358A6FF" width="22" align="absmiddle" />
+        &nbsp;<a href="https://github.com/Rywent/WinTrayMemory">WinTrayMemory</a>
+      </h3>
       <p>
-        <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white" />
-        <img src="https://img.shields.io/badge/.NET%208-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-        <img src="https://img.shields.io/badge/WPF-0078D4?style=flat-square&logo=windows&logoColor=white" />
-        <img src="https://img.shields.io/github/stars/Rywent/WinTrayMemory?style=flat-square" />
+        <img src="https://img.shields.io/github/stars/Rywent/WinTrayMemory?style=flat-square&color=21262D&labelColor=21262D&logo=github&logoColor=58A6FF&label=Stars" alt="Stars" />
+        <img src="https://img.shields.io/github/forks/Rywent/WinTrayMemory?style=flat-square&color=21262D&labelColor=21262D&logo=git&logoColor=58A6FF&label=Forks" alt="Forks" />
+      </p>
+      <p>
+        Lightweight Windows memory management utility powered by native WinAPI.
+      </p>
+      <!-- Features -->
+      <p>
+        <img src="https://api.iconify.design/lucide/activity.svg?color=%2358A6FF" width="16" align="absmiddle" />
+        &nbsp;Real-time process monitoring
+      </p>
+      <p>
+        <img src="https://api.iconify.design/lucide/cpu.svg?color=%2358A6FF" width="16" align="absmiddle" />
+        &nbsp;Native memory management
+      </p>
+      <p>
+        <img src="https://api.iconify.design/lucide/monitor.svg?color=%2358A6FF" width="16" align="absmiddle" />
+        &nbsp;System tray integration
+      </p>
+      <!-- Technologies -->
+      <p>
+        <img src="https://img.shields.io/badge/C%23-21262D?style=flat-square" />
+        <img src="https://img.shields.io/badge/.NET_8-21262D?style=flat-square&logo=dotnet&logoColor=58A6FF" />
+        <img src="https://img.shields.io/badge/WPF-21262D?style=flat-square" />
+        <img src="https://img.shields.io/badge/WinAPI-21262D?style=flat-square" />
+      </p>
+      <p>
+        <img src="https://api.iconify.design/lucide/github.svg?color=%2358A6FF" width="16" align="absmiddle" />
+        &nbsp;<a href="https://github.com/Rywent/WinTrayMemory">View repository</a>
       </p>
     </td>
+    <!-- PixelHabit -->
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Rywent/PixelHabit">📱 PixelHabit</a></h3>
-      <p>Beautiful minimalist habit tracker for Android built with Material 3 / Material You. Habits, Lifestyles, Quests, Focus timer (Pomodoro), streaks and rich statistics.</p>
+      <h3>
+        <img src="https://api.iconify.design/lucide/smartphone.svg?color=%2358A6FF" width="22" align="absmiddle" />
+        &nbsp;<a href="https://github.com/Rywent/PixelHabit">PixelHabit</a>
+      </h3>
       <p>
-        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
-        <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" />
-        <img src="https://img.shields.io/badge/Material%203-6750A4?style=flat-square&logo=materialdesign&logoColor=white" />
-        <img src="https://img.shields.io/github/stars/Rywent/PixelHabit?style=flat-square" />
+        <img src="https://img.shields.io/github/stars/Rywent/PixelHabit?style=flat-square&color=21262D&labelColor=21262D&logo=github&logoColor=58A6FF&label=Stars" alt="Stars" />
+        <img src="https://img.shields.io/github/forks/Rywent/PixelHabit?style=flat-square&color=21262D&labelColor=21262D&logo=git&logoColor=58A6FF&label=Forks" alt="Forks" />
+      </p>
+      <p>
+        Minimalist Android habit tracker inspired by Material You design.
+      </p>
+      <!-- Features -->
+      <p>
+        <img src="https://api.iconify.design/lucide/calendar-check.svg?color=%2358A6FF" width="16" align="absmiddle" />
+        &nbsp;Habit &amp; lifestyle tracking
+      </p>
+      <p>
+        <img src="https://api.iconify.design/lucide/timer.svg?color=%2358A6FF" width="16" align="absmiddle" />
+        &nbsp;Pomodoro focus timer
+      </p>
+      <p>
+        <img src="https://api.iconify.design/lucide/chart-no-axes-combined.svg?color=%2358A6FF" width="16" align="absmiddle" />
+        &nbsp;Streaks &amp; statistics
+      </p>
+      <!-- Technologies -->
+      <p>
+        <img src="https://img.shields.io/badge/Kotlin-21262D?style=flat-square&logo=kotlin&logoColor=58A6FF" />
+        <img src="https://img.shields.io/badge/Jetpack_Compose-21262D?style=flat-square&logo=jetpackcompose&logoColor=58A6FF" />
+        <img src="https://img.shields.io/badge/Material_3-21262D?style=flat-square&logo=materialdesign&logoColor=58A6FF" />
+      </p>
+      <p>
+        <img src="https://api.iconify.design/lucide/github.svg?color=%2358A6FF" width="16" align="absmiddle" />
+        &nbsp;<a href="https://github.com/Rywent/PixelHabit">View repository</a>
       </p>
     </td>
   </tr>
@@ -157,7 +212,11 @@
 
 <br>
 
+<!-- Contribution Activity -->
 <div align="center">
-  <h3>🐍 Contribution Activity</h3>
-  <img src="https://github.com/Rywent/Rywent/raw/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  <h3>
+    <img src="https://api.iconify.design/mdi/snake.svg?color=%2358A6FF" width="22" align="absmiddle" />
+    &nbsp;Contribution Activity
+  </h3>
+  <img src="https://github.com/Rywent/Rywent/raw/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Activity" />
 </div>
