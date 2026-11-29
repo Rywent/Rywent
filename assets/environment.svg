@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="166" viewBox="0 0 360 166" role="img" aria-label="Rywent development environment">
+  <g transform="translate(24 43)" fill="#1793d1">
+    <path d="M50 3 C44 18 42 23 38 32 C43 37 49 42 56 46 C48 43 41 39 35 36 C26 56 15 73 4 91 C19 82 32 77 41 77 C38 63 45 53 50 53 C57 53 62 64 59 77 C72 79 83 84 96 91 C87 77 79 65 73 52 C63 49 58 45 54 41 L70 47 C60 26 54 12 50 3Z"/>
+    <animate attributeName="opacity" values="1;0.65;1" dur="5s" repeatCount="indefinite"/>
+  </g>
+  <g font-family="JetBrains Mono, DejaVu Sans Mono, monospace" font-size="12" fill="#c9d1d9">
+    <text x="142" y="23" fill="#58a6ff" font-weight="bold">rywent@archlinux</text>
+    <path d="M142 35 H270" stroke="#484f58" stroke-dasharray="4 3"/>
+    <text x="142" y="53"><tspan fill="#58a6ff">OS: </tspan>Arch Linux</text>
+    <text x="142" y="71"><tspan fill="#58a6ff">WM: </tspan>bspwm</text>
+    <text x="142" y="89"><tspan fill="#58a6ff">Display: </tspan>X11</text>
+    <text x="142" y="107"><tspan fill="#58a6ff">Shell: </tspan>fish</text>
+    <text x="142" y="125"><tspan fill="#58a6ff">IDE: </tspan>JetBrains Rider</text>
+  </g>
+  <g transform="translate(142 139)">
+    <path fill="#30363d" d="M0 0h16v10H0z"/><path fill="#484f58" d="M16 0h16v10H16z"/><path fill="#1f6feb" d="M32 0h16v10H32z"/><path fill="#007fff" d="M48 0h16v10H48z"/><path fill="#58a6ff" d="M64 0h16v10H64z"/><path fill="#8b949e" d="M80 0h16v10H80z"/><path fill="#c9d1d9" d="M96 0h16v10H96z"/>
+  </g>
+</svg>
