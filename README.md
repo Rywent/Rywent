@@ -1,19 +1,26 @@
+<!-- FC gif -->
 <p align="center">
   <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/f606466f-4cc9-4cb1-8ad6-80a7eeea9e7e" alt="Fight Club" width="600" />
 </p>
 
-<h3 align="center">Fullstack Developer | React, TypeScript & ASP.NET Core | WPF Desktop</h3>
+<!-- Terminal & Stack -->
+<h3 align="center">.NET Developer | Backend & Full-Stack Development</h3>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=16&duration=3000&pause=1500&color=8B949E&center=true&vCenter=true&width=600&height=35&lines=%24+building+reliable+backend+systems;%24+C%23+%2F+.NET+%2F+ASP.NET+Core;%24+PostgreSQL+%2F+EF+Core+%2F+Docker;%24+exploring+distributed+systems;%24+developing+hookd;%24+powered+by+Arch+Linux;%24+less+noise%2C+more+engineering" alt="Typing SVG" />
+</div>
 
+<!-- Counters -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Rywent&style=flat-square&color=007FFF&label=Views" alt="Views" />
   <a href="https://github.com/Rywent">
-    <img src="https://img.shields.io/github/followers/Rywent?label=Follow&style=social" alt="GitHub followers" />
+    <img src="https://img.shields.io/github/followers/Rywent?label=Followers&style=flat-square&logo=github&logoColor=white&color=007FFF&labelColor=21262D" alt="Followers" />
   </a>
   <a href="https://github.com/Rywent?tab=repositories">
-    <img src="https://img.shields.io/github/stars/Rywent?style=social" alt="Total Stars" />
+    <img src="https://img.shields.io/github/stars/Rywent?label=Stars&style=flat-square&logo=github&logoColor=white&color=007FFF&labelColor=21262D" alt="Stars" />
   </a>
 </p>
 
+<!-- Main info -->
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
@@ -30,13 +37,16 @@
         <li>Desktop apps with WPF / .NET</li>
         <li>Material You design & Jetpack Compose</li>
       </ul>
-      <h3>📬 Connect with me</h3>
+      <h3>Connect with me</h3>
       <p>
         <a href="https://github.com/Rywent">
-          <img src="https://img.shields.io/badge/GitHub-007FFF?style=for-the-badge&logo=github&logoColor=white" />
+          <img src="https://img.shields.io/badge/GitHub-21262D?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
         </a>
         <a href="https://t.me/Ryweent">
-          <img src="https://img.shields.io/badge/Telegram-007FFF?style=for-the-badge&logo=telegram&logoColor=white" />
+          <img src="https://img.shields.io/badge/Telegram-21262D?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" />
+        </a>
+        <a href="https://yaroslav-dev.yakuzminwork.workers.dev/">
+          <img src="https://img.shields.io/badge/Portfolio-21262D?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" />
         </a>
       </p>
     </td>
