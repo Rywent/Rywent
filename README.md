@@ -23,20 +23,56 @@
 <!-- Main info -->
 <table width="100%">
   <tr>
+    <!-- Left column -->
     <td width="50%" valign="top">
-     <h3>What I'm doing</h3>
-    <ul>
-      <li>Building <a href="https://github.com/Rywent/hookd"><b>Hookd</b></a> – A self-hosted service for reliable, asynchronous webhook delivery.</li>
-      <li>Deepening my knowledge of <b>ASP.NET Core, EF Core & PostgreSQL</b>.</li>
-      <li>Exploring <b>backend architecture, background processing & distributed systems</b>.</li>
-      <li>Open to <b>open-source collaboration & .NET development opportunities</b>.</li>
-    </ul>
-      <h3>Currently focusing on</h3>
-      <ul>
-        <li>Backend architecture & performance</li>
-        <li>Desktop apps with WPF / .NET</li>
-        <li>Material You design & Jetpack Compose</li>
-      </ul>
+      <!-- Current Project -->
+      <h3>Current Project</h3>
+      <p>
+      <img src="https://api.iconify.design/lucide/webhook.svg?color=%2358A6FF" width="20" align="absmiddle" />
+      &nbsp;<a href="https://github.com/Rywent/hookd"><b>hookd</b></a>
+      &nbsp;
+      <img src="https://img.shields.io/github/stars/Rywent/hookd?style=flat-square&color=21262D&labelColor=21262D&logo=github&logoColor=58A6FF&label=Stars" align="absmiddle" alt="Stars" />
+      <img src="https://img.shields.io/github/last-commit/Rywent/hookd?style=flat-square&color=21262D&labelColor=21262D&logo=git&logoColor=58A6FF&label=Last%20commit" align="absmiddle" alt="Last commit" />
+    </p>
+      <p>
+        Self-hosted service for reliable, asynchronous webhook delivery.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/.NET_10-21262D?style=flat-square&logo=dotnet&logoColor=58A6FF" />
+        <img src="https://img.shields.io/badge/PostgreSQL-21262D?style=flat-square&logo=postgresql&logoColor=58A6FF" />
+        <img src="https://img.shields.io/badge/Docker-21262D?style=flat-square&logo=docker&logoColor=58A6FF" />
+      </p>
+      <!-- Engineering Focus -->
+      <h3>Engineering Focus</h3>
+      <p>
+        <img src="https://api.iconify.design/lucide/layers.svg?color=%2358A6FF" width="18" align="absmiddle" />
+        &nbsp;<b>Backend architecture</b><br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <sub>Maintainable and scalable services</sub>
+      </p>
+      <p>
+        <img src="https://api.iconify.design/lucide/cpu.svg?color=%2358A6FF" width="18" align="absmiddle" />
+        &nbsp;<b>Asynchronous processing</b><br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <sub>Background workers & concurrency</sub>
+      </p>
+      <p>
+        <img src="https://api.iconify.design/lucide/network.svg?color=%2358A6FF" width="18" align="absmiddle" />
+        &nbsp;<b>Distributed systems</b><br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <sub>Reliability & fault tolerance</sub>
+      </p>
+      <p>
+        <img src="https://api.iconify.design/lucide/gauge.svg?color=%2358A6FF" width="18" align="absmiddle" />
+        &nbsp;<b>Performance</b><br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <sub>Efficient resource management</sub>
+      </p>
+      <p>
+        <img src="https://api.iconify.design/mdi/circle.svg?color=%233FB950" width="10" />
+        &nbsp;<sub>Open to .NET development opportunities</sub>
+      </p>
+      <!-- Contacts -->
       <h3>Connect with me</h3>
       <p>
         <a href="https://github.com/Rywent">
@@ -45,45 +81,48 @@
         <a href="https://t.me/Ryweent">
           <img src="https://img.shields.io/badge/Telegram-21262D?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" />
         </a>
-        <a href="https://yaroslav-dev.yakuzminwork.workers.dev/">
-          <img src="https://img.shields.io/badge/Portfolio-21262D?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" />
-        </a>
+      </p>
+      <!-- Development Environment -->
+      <h3>Development Environment</h3>
+      <p align="center">
+        <img src="./assets/environment.svg" width="100%" alt="Development Environment" />
       </p>
     </td>
+    <!-- Right column -->
     <td width="50%" valign="top">
-  <h3>Tech Stack</h3>
-  
-  <p><b>Backend</b></p>
-  <p>
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,postgres,sqlite,docker&theme=dark" />
-  </p>
-  <p>
-    <img src="https://img.shields.io/badge/Serilog-000000?style=for-the-badge&logo=serilog&logoColor=white" height="28"/>
-    <img src="https://img.shields.io/badge/AutoMapper-8A2BE2?style=for-the-badge&logo=automapper&logoColor=white" height="28"/>
-    <img src="https://img.shields.io/badge/FluentValidation-512BD4?style=for-the-badge&logo=fluent&logoColor=white" height="28"/>
-    <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" height="28"/>
-  </p>
-
-  <p><b>Frontend</b></p>
-  <p>
-    <img src="https://skillicons.dev/icons?i=ts,react,js,html,css&theme=dark" />
-  </p>
-
-  <p><b>Desktop</b></p>
-  <p>
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,rider&theme=dark" />
-  </p>
-
-  <p><b>Android</b></p>
-  <p>
-    <img src="https://skillicons.dev/icons?i=kotlin,androidstudio&theme=dark" />
-  </p>
-
-  <p><b>Tools & Others</b></p>
-  <p>
-    <img src="https://skillicons.dev/icons?i=git,github,figma,linux,docker&theme=dark" />
-  </p>
-</td>
+      <h3>Tech Stack</h3>
+      <!-- Backend -->
+      <p><b>Backend</b></p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=cs,dotnet,postgres,sqlite,docker&theme=dark" />
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Serilog-000000?style=for-the-badge&logo=serilog&logoColor=white" height="28"/>
+        <img src="https://img.shields.io/badge/AutoMapper-8A2BE2?style=for-the-badge&logo=automapper&logoColor=white" height="28"/>
+        <img src="https://img.shields.io/badge/FluentValidation-512BD4?style=for-the-badge&logo=fluent&logoColor=white" height="28"/>
+        <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" height="28"/>
+      </p>
+      <!-- Frontend -->
+      <p><b>Frontend</b></p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=ts,react,js,html,css&theme=dark" />
+      </p>
+      <!-- Desktop -->
+      <p><b>Desktop</b></p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,rider&theme=dark" />
+      </p>
+      <!-- Android -->
+      <p><b>Android</b></p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=kotlin,androidstudio&theme=dark" />
+      </p>
+      <!-- Tools -->
+      <p><b>Tools & Others</b></p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=git,github,figma,linux,docker&theme=dark" />
+      </p>
+    </td>
   </tr>
 </table>
 
