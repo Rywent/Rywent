@@ -91,17 +91,19 @@
     <!-- Right column -->
     <td width="50%" valign="top">
       <h3>Tech Stack</h3>
-      <!-- Backend -->
-      <p><b>Backend</b></p>
-      <p>
-        <img src="https://skillicons.dev/icons?i=cs,dotnet,postgres,sqlite,docker&theme=dark" />
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/Serilog-000000?style=for-the-badge&logo=serilog&logoColor=white" height="28"/>
-        <img src="https://img.shields.io/badge/AutoMapper-8A2BE2?style=for-the-badge&logo=automapper&logoColor=white" height="28"/>
-        <img src="https://img.shields.io/badge/FluentValidation-512BD4?style=for-the-badge&logo=fluent&logoColor=white" height="28"/>
-        <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" height="28"/>
-      </p>
+     <!-- Backend -->
+    <p><b>Backend</b></p>
+    <p>
+      <img src="https://skillicons.dev/icons?i=cs,dotnet,postgres,sqlite,docker&theme=dark" />
+    </p>
+    <p>
+      <img src="https://img.shields.io/badge/ASP.NET_Core-21262D?style=flat-square&logo=dotnet&logoColor=58A6FF" />
+      <img src="https://img.shields.io/badge/EF_Core-21262D?style=flat-square&logo=dotnet&logoColor=58A6FF" />
+      <img src="https://img.shields.io/badge/Serilog-21262D?style=flat-square" />
+      <img src="https://img.shields.io/badge/AutoMapper-21262D?style=flat-square" />
+      <img src="https://img.shields.io/badge/FluentValidation-21262D?style=flat-square" />
+      <img src="https://img.shields.io/badge/JWT-21262D?style=flat-square&logo=jsonwebtokens&logoColor=58A6FF" />
+    </p>
       <!-- Frontend -->
       <p><b>Frontend</b></p>
       <p>
